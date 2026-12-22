@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf7">
+  <meta name="description" content="Moping Ding — Computer Vision, Multimodal AI, AI Agents, and 3D/4D Vision.">
+  <meta property="og:title" content="Moping Ding | Cute Academic Homepage">
+  <meta property="og:description" content="A little corner for research, ideas, and code.">
+  <meta property="og:type" content="website">
+  <title>Moping Ding | Personal Homepage</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="Moping homepage">
+        <span class="brand-mark">m<span>♡</span></span>
+        <span class="brand-name">moping's space</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#about" data-i18n="navAbout">关于我</a>
+        <a href="#research" data-i18n="navResearch">研究方向</a>
+        <a href="#projects" data-i18n="navProjects">项目</a>
+        <a href="#publications" data-i18n="navPublications">论文</a>
+        <a href="#journey" data-i18n="navJourney">经历</a>
+        <a href="#contact" data-i18n="navContact">联系</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language">
+          <span class="lang-cn">中</span><span class="lang-divider">/</span><span class="lang-en">EN</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="#about" data-i18n="navAbout">关于我</a>
+      <a href="#research" data-i18n="navResearch">研究方向</a>
+      <a href="#projects" data-i18n="navProjects">项目</a>
+      <a href="#publications" data-i18n="navPublications">论文</a>
+      <a href="#journey" data-i18n="navJourney">经历</a>
+      <a href="#contact" data-i18n="navContact">联系</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">你好，欢迎来到我的小小研究空间</span></div>
+        <h1><span data-i18n="heroHello">你好，我是</span><br><span class="name-gradient">Moping Ding</span><span class="hero-sparkle">✳</span></h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">计算机视觉研究者 · 多模态智能探索者</p>
+        <p class="hero-description" data-i18n="heroDescription">
+          我喜欢让视觉、几何与智能体发生有趣的连接。这里记录我的研究、项目、实验，以及一些正在生长的想法。
+        </p>
+        <div class="hero-tags">
+          <span class="soft-tag tag-pink">Computer Vision</span>
+          <span class="soft-tag tag-blue">Multimodal AI</span>
+          <span class="soft-tag tag-lilac">AI Agents</span>
+          <span class="soft-tag tag-green">3D / 4D Vision</span>
+        </div>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#projects"><span data-i18n="heroProjectsBtn">看看我的项目</span><span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#contact"><span data-i18n="heroContactBtn">联系我</span><span aria-hidden="true">♡</span></a>
+        </div>
+        <div class="hero-footnote"><span class="tiny-paw">🐾</span><span data-i18n="heroFootnote">Research, code & a little curiosity.</span></div>
+      </div>
+
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <span class="floating-star star-one">✦</span>
+        <span class="floating-star star-two">✧</span>
+        <span class="floating-heart">♡</span>
+        <div class="cat-card">
+          <div class="cat-card-top"><span data-i18n="catCardLabel">今天也要好好探索呀</span><span class="cat-card-dots">•••</span></div>
+          <img class="hero-cat" src="assets/img/cat-mascot.svg" alt="A cute pastel cat mascot holding a tiny star">
+          <div class="cat-caption">
+            <span class="cat-caption-title" data-i18n="catName">研究小猫</span>
+            <span class="cat-caption-sub" data-i18n="catRole">Curious mind, tiny paws.</span>
+          </div>
+        </div>
+        <div class="floating-note note-top"><span>✿</span><span data-i18n="floatingNoteOne">stay curious</span></div>
+        <div class="floating-note note-bottom"><span>☁</span><span data-i18n="floatingNoteTwo">ideas in progress</span></div>
+      </div>
+      <div class="hero-bottom-hint"><span></span><span data-i18n="scrollHint">向下探索</span></div>
+    </section>
+
+    <section class="section-shell section-block" id="about">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker" data-i18n="aboutKicker">A LITTLE INTRODUCTION</p>
+          <h2 data-i18n="aboutTitle">关于我 <span class="heading-flower">✿</span></h2>
+        </div>
+        <p class="section-aside" data-i18n="aboutAside">把好奇心变成问题，再把问题变成可以验证的研究。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card card-surface">
+          <div class="card-icon icon-pink">☁</div>
+          <h3 data-i18n="aboutCardTitle">你好呀，很高兴认识你！</h3>
+          <p data-i18n="aboutText">
+            我是丁莫平（Moping Ding），计算机科学背景，主要关注计算机视觉、多模态学习与智能体。近期的研究兴趣集中在 3D/4D 场景理解、空间智能、视觉分割与高效模型适配。
+          </p>
+          <p data-i18n="aboutTextTwo">
+            我喜欢从清晰的问题出发，设计简洁、可复现的实验，并把研究想法落实为可运行的代码。这个页面会持续更新我的研究进展与开源项目。
+          </p>
+          <div class="about-signature"><span>with curiosity,</span><strong>Moping ♡</strong></div>
+        </article>
+        <aside class="now-card">
+          <div class="now-card-header"><span class="status-pulse"></span><span data-i18n="nowTitle">最近在探索</span></div>
+          <ul class="now-list">
+            <li><span class="now-emoji">🧊</span><span data-i18n="nowOne">4D 重建与动态场景几何理解</span></li>
+            <li><span class="now-emoji">🪄</span><span data-i18n="nowTwo">VLM 与空间智能 Agent</span></li>
+            <li><span class="now-emoji">🧩</span><span data-i18n="nowThree">视觉分割与参数高效适配</span></li>
+            <li><span class="now-emoji">🛠️</span><span data-i18n="nowFour">可复现的研究工程与评测</span></li>
+          </ul>
+          <div class="now-card-footer"><span data-i18n="nowFooter">慢慢做，持续变好。</span><span>✧</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="research">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker" data-i18n="researchKicker">WHAT I AM INTERESTED IN</p>
+          <h2 data-i18n="researchTitle">研究方向 <span class="heading-flower">✿</span></h2>
+        </div>
+        <p class="section-aside" data-i18n="researchAside">从像素到几何，再到能够理解和行动的智能系统。</p>
+      </div>
+      <div class="research-grid">
+        <article class="research-card research-pink reveal">
+          <div class="research-card-top"><span class="research-icon">◉</span><span class="card-index">01</span></div>
+          <h3>Computer Vision</h3>
+          <p data-i18n="researchCv">视觉分割、目标检测、跟踪与鲁棒视觉表征。</p>
+          <div class="mini-tags"><span>Segmentation</span><span>Detection</span><span>Tracking</span></div>
+          <span class="card-decoration">✿</span>
+        </article>
+        <article class="research-card research-blue reveal">
+          <div class="research-card-top"><span class="research-icon">⌘</span><span class="card-index">02</span></div>
+          <h3>3D / 4D Vision</h3>
+          <p data-i18n="research3d">动态场景重建、相机位姿、深度估计与时空几何。</p>
+          <div class="mini-tags"><span>Reconstruction</span><span>Geometry</span><span>Pose</span></div>
+          <span class="card-decoration">✧</span>
+        </article>
+        <article class="research-card research-lilac reveal">
+          <div class="research-card-top"><span class="research-icon">✧</span><span class="card-index">03</span></div>
+          <h3>VLM & Spatial AI</h3>
+          <p data-i18n="researchVlm">多视角空间感知、视觉语言理解与几何约束推理。</p>
+          <div class="mini-tags"><span>VLM</span><span>Spatial Reasoning</span><span>3D QA</span></div>
+          <span class="card-decoration">♡</span>
+        </article>
+        <article class="research-card research-green reveal">
+          <div class="research-card-top"><span class="research-icon">⌘</span><span class="card-index">04</span></div>
+          <h3>AI Agents</h3>
+          <p data-i18n="researchAgent">工具调用、任务分解、多模态感知与可靠执行。</p>
+          <div class="mini-tags"><span>Agent</span><span>Tool Use</span><span>Reasoning</span></div>
+          <span class="card-decoration">☁</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="projects">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker" data-i18n="projectsKicker">THINGS I HAVE BEEN BUILDING</p>
+          <h2 data-i18n="projectsTitle">精选项目 <span class="heading-flower">✿</span></h2>
+        </div>
+        <p class="section-aside" data-i18n="projectsAside">一些正在推进的研究与工程实践。</p>
+      </div>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card"><div class="project-card-top"><span class="project-symbol">◈</span><span class="project-status">Research</span></div><h3>GeoTrust4D</h3><p>4D Reconstruction · Dynamic Scene Understanding</p></article>
+        <article class="project-card"><div class="project-card-top"><span class="project-symbol">✧</span><span class="project-status">Prototype</span></div><h3>Spatial Intelligence Agent</h3><p>Multi-view Geometry · VLM · Spatial Reasoning</p></article>
+        <article class="project-card"><div class="project-card-top"><span class="project-symbol">◉</span><span class="project-status">Research</span></div><h3>TriEvo-MoE-LoRA</h3><p>SAM2 · Multi-domain Segmentation · MoE</p></article>
+        <article class="project-card"><div class="project-card-top"><span class="project-symbol">⌁</span><span class="project-status">Applied Vision</span></div><h3>FreqPCB-YOLO</h3><p>PCB Defect Detection · Few-shot · Frequency Domain</p></article>
+      </div>
+      <p class="section-footnote" data-i18n="projectFootnote">项目链接可在 assets/js/main.js 中配置；未公开的研究请先保持为简介，不要放出私有代码或未公开数据。</p>
+    </section>
+
+    <section class="section-shell section-block" id="publications">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">PAPERS & PREPRINTS</p>
+          <h2 data-i18n="publicationsTitle">论文与发表 <span class="heading-flower">✿</span></h2>
+        </div>
+        <p class="section-aside" data-i18n="publicationsAside">只列出可公开核验的论文信息。</p>
+      </div>
+      <div class="publication-panel card-surface">
+        <div class="publication-icon">📚</div>
+        <div>
+          <h3 data-i18n="publicationEmptyTitle">论文列表正在整理中</h3>
+          <p data-i18n="publicationEmptyText">待补充论文标题、作者顺序、会议 / 期刊、年份与公开链接。确认信息后，可在 main.js 的 PUBLICATIONS 数组中添加。</p>
+        </div>
+        <span class="publication-sparkle">✧</span>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="journey">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">THE JOURNEY SO FAR</p>
+          <h2 data-i18n="journeyTitle">教育与经历 <span class="heading-flower">✿</span></h2>
+        </div>
+        <p class="section-aside" data-i18n="journeyAside">每一步都在为下一次探索积累能量。</p>
+      </div>
+      <div class="journey-grid">
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div class="timeline-date">2026 —</div>
+            <h3 data-i18n="eduSoochow">苏州大学 · 计算机科学与技术（硕士阶段）</h3>
+            <p data-i18n="eduSoochowDesc">研究兴趣：计算机视觉、多模态理解与空间智能。</p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div class="timeline-date">2022 — 2026</div>
+            <h3 data-i18n="eduSwpu">西南石油大学 · 计算机科学与技术（本科）</h3>
+            <p data-i18n="eduSwpuDesc">GPA 4.15 / 5.0 · 专业前 5%</p>
+          </article>
+        </div>
+        <aside class="achievement-card">
+          <p class="section-kicker" data-i18n="highlightsKicker">A FEW HIGHLIGHTS</p>
+          <div class="achievement-number"><strong>24</strong><span data-i18n="awardsLabel">项国家级 / 省级奖项</span></div>
+          <div class="achievement-number"><strong>2</strong><span data-i18n="patentsLabel">项发明专利</span></div>
+          <div class="achievement-number"><strong>1</strong><span data-i18n="firstAuthorLabel">篇第一作者会议论文</span></div>
+          <div class="achievement-note" data-i18n="achievementNote">持续学习，也持续把想法做出来。</div>
+          <span class="achievement-doodle">♡</span>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="toolbox">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">MY TOOLBOX</p>
+          <h2 data-i18n="skillsTitle">常用工具与技术 <span class="heading-flower">✿</span></h2>
+        </div>
+        <p class="section-aside" data-i18n="skillsAside">在研究问题中不断扩展工具箱。</p>
+      </div>
+      <div class="skills-panel card-surface">
+        <div class="skill-group"><span class="skill-group-label">Languages</span><div class="skill-pills"><span>Python</span><span>C++</span><span>SQL</span></div></div>
+        <div class="skill-group"><span class="skill-group-label">Deep Learning</span><div class="skill-pills"><span>PyTorch</span><span>Transformers</span><span>LoRA</span><span>MoE</span></div></div>
+        <div class="skill-group"><span class="skill-group-label">Vision</span><div class="skill-pills"><span>OpenCV</span><span>SAM / SAM2</span><span>YOLO</span><span>3D Geometry</span></div></div>
+        <div class="skill-group"><span class="skill-group-label">Engineering</span><div class="skill-pills"><span>Linux</span><span>Git</span><span>Docker</span><span>CUDA</span></div></div>
+      </div>
+    </section>
+
+    <section class="section-shell contact-section" id="contact">
+      <div class="contact-card">
+        <div class="contact-cat"><img src="assets/img/cat-mascot.svg" alt="" aria-hidden="true"></div>
+        <div class="contact-copy">
+          <p class="section-kicker" data-i18n="contactKicker">SAY HELLO</p>
+          <h2 data-i18n="contactTitle">一起聊聊有趣的想法吧！</h2>
+          <p data-i18n="contactText">欢迎交流计算机视觉、多模态 AI、Agent、3D / 4D 视觉，也欢迎讨论合作与实习机会。</p>
+          <div class="contact-links" id="contact-links">
+            <a class="contact-link" id="email-link" href="mailto:YOUR_EMAIL@example.com"><span>✉</span><span>Email</span><b>↗</b></a>
+            <a class="contact-link" id="github-link" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noreferrer"><span>⌘</span><span>GitHub</span><b>↗</b></a>
+            <a class="contact-link" id="scholar-link" href="#" target="_blank" rel="noreferrer"><span>▤</span><span>Google Scholar</span><b>↗</b></a>
+          </div>
+        </div>
+        <span class="contact-decoration decoration-one">✧</span>
+        <span class="contact-decoration decoration-two">♡</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Moping Ding</span>
+      <span data-i18n="footerMade">用好奇心和一点点猫猫能量制作 ♡</span>
+      <a href="#home" data-i18n="backToTop">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
