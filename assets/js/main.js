@@ -43,7 +43,8 @@ const translations = {
     researchAgent: "工具调用、任务分解、多模态感知与可靠执行。",
     projectsKicker: "THINGS I HAVE BEEN BUILDING", projectsTitle: "精选项目 ✿",
     projectsAside: "一些正在推进的研究与工程实践。",
-    projectFootnote: "项目链接可在 assets/js/main.js 中配置；未公开的研究请先保持为简介，不要放出私有代码或未公开数据。",
+    projectsEmptyTitle: "项目正在打磨中",
+    projectsEmptyText: "相关研究与工程项目仍在推进中，待阶段性完成后会陆续在这里整理展示。",
     publicationsTitle: "论文与发表 ✿", publicationsAside: "只列出可公开核验的论文信息。",
     publicationEmptyTitle: "论文列表正在整理中",
     publicationEmptyText: "待补充论文标题、作者顺序、会议 / 期刊、年份与公开链接。确认信息后，可在 main.js 的 PUBLICATIONS 数组中添加。",
@@ -51,7 +52,6 @@ const translations = {
     eduSoochow: "苏州大学 · 计算机科学与技术（硕士阶段）",
     eduSoochowDesc: "研究兴趣：计算机视觉、多模态理解与空间智能。",
     eduSwpu: "西南石油大学 · 计算机科学与技术（本科）",
-    eduSwpuDesc: "GPA 4.15 / 5.0 · 专业前 5%",
     highlightsKicker: "A FEW HIGHLIGHTS", awardsLabel: "项国家级 / 省级奖项",
     patentsLabel: "项发明专利", firstAuthorLabel: "篇第一作者会议论文",
     achievementNote: "持续学习，也持续把想法做出来。",
@@ -93,7 +93,8 @@ const translations = {
     researchAgent: "Tool use, task decomposition, multimodal perception, and reliable execution.",
     projectsKicker: "THINGS I HAVE BEEN BUILDING", projectsTitle: "Selected Projects ✿",
     projectsAside: "Research explorations and engineering projects in progress.",
-    projectFootnote: "Configure project links in assets/js/main.js. Keep unpublished research at a high level; do not expose private code or unreleased data.",
+    projectsEmptyTitle: "Projects are in progress",
+    projectsEmptyText: "Ongoing research and engineering projects will be shared here once they reach a ready milestone.",
     publicationsTitle: "Publications ✿", publicationsAside: "Only publicly verifiable bibliographic information will be listed here.",
     publicationEmptyTitle: "Publication list is being prepared",
     publicationEmptyText: "Add the title, author order, venue, year, and public URL once confirmed. You can add records to the PUBLICATIONS array in main.js.",
@@ -101,7 +102,6 @@ const translations = {
     eduSoochow: "Soochow University · Computer Science (M.S. track)",
     eduSoochowDesc: "Research interests: computer vision, multimodal understanding, and spatial intelligence.",
     eduSwpu: "Southwest Petroleum University · B.Eng. in Computer Science",
-    eduSwpuDesc: "GPA: 4.15 / 5.0 · Top 5% in the program",
     highlightsKicker: "A FEW HIGHLIGHTS", awardsLabel: "national / provincial awards",
     patentsLabel: "invention patents", firstAuthorLabel: "first-author conference paper",
     achievementNote: "Keep learning, and keep building.",
@@ -128,31 +128,14 @@ const PUBLICATIONS = [
   // }
 ];
 
+/* Add completed projects here when ready to showcase. */
 const PROJECTS = [
-  {
-    id: "geotrust4d", title: "GeoTrust4D", status: "projectResearch",
-    desc: "projectGeoDesc",
-    subtitle: "4D Reconstruction · Dynamic Scene Understanding",
-    tags: ["4D Reconstruction", "Camera Pose", "Depth", "Tracking"]
-  },
-  {
-    id: "spatialAgent", title: "Spatial Intelligence Agent", status: "projectPrototype",
-    desc: "projectAgentDesc",
-    subtitle: "Multi-view Geometry · VLM · Spatial Reasoning",
-    tags: ["Multi-view", "SAM3", "Depth", "VLM"]
-  },
-  {
-    id: "trievo", title: "TriEvo-MoE-LoRA", status: "projectResearch",
-    desc: "projectTrievoDesc",
-    subtitle: "SAM2 · Multi-domain Segmentation · MoE",
-    tags: ["SAM2", "LoRA", "MoE", "Segmentation"]
-  },
-  {
-    id: "freqpcb", title: "FreqPCB-YOLO", status: "projectApplied",
-    desc: "projectPcbDesc",
-    subtitle: "PCB Defect Detection · Few-shot · Frequency Domain",
-    tags: ["YOLO", "Few-shot", "Frequency", "Detection"]
-  }
+  // {
+  //   id: "projectId", title: "Project Title", status: "projectResearch",
+  //   desc: "projectDescKey",
+  //   subtitle: "Topic · Keywords",
+  //   tags: ["Tag1", "Tag2"]
+  // }
 ];
 
 let currentLanguage = "zh";
@@ -173,6 +156,18 @@ function applyLanguage(language) {
 
 function renderProjects() {
   const grid = document.getElementById("project-grid");
+  if (!PROJECTS.length) {
+    grid.innerHTML = `
+      <div class="publication-panel card-surface">
+        <div class="publication-icon">🌱</div>
+        <div>
+          <h3>${escapeHtml(translations[currentLanguage].projectsEmptyTitle)}</h3>
+          <p>${escapeHtml(translations[currentLanguage].projectsEmptyText)}</p>
+        </div>
+        <span class="publication-sparkle">✧</span>
+      </div>`;
+    return;
+  }
   grid.innerHTML = PROJECTS.map((project) => {
     const status = translations[currentLanguage][project.status];
     const desc = translations[currentLanguage][project.desc];
