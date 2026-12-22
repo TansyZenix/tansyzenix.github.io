@@ -138,7 +138,7 @@ const PROJECTS = [
   // }
 ];
 
-let currentLanguage = "zh";
+let currentLanguage = "en";
 
 function applyLanguage(language) {
   currentLanguage = language;
@@ -279,7 +279,7 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("language-toggle").addEventListener("click", () => {
     applyLanguage(currentLanguage === "zh" ? "en" : "zh");
   });
-  applyLanguage("zh");
+  applyLanguage("en");
   configureContactLinks();
   setupNavigation();
   setupScrollEffects();
